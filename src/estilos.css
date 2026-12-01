@@ -1,0 +1,48 @@
+/* Bootstrap aporta las columnas, tarjetas, botones y formularios.
+   Aquí solo agregamos algunos detalles de la página. */
+
+body {
+  background-color: #f5f7fa;
+  color: #253447;
+}
+
+.encabezado {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* Los dibujos de los productos son emojis, no imágenes descargadas. */
+.ilustracion {
+  background-color: #eaf0f6;
+  padding: 22px;
+  text-align: center;
+  font-size: 3rem;
+}
+
+.detalle {
+  font-size: 5rem;
+}
+
+.nombre-producto {
+  text-decoration: none;
+}
+
+.nombre-producto:hover {
+  text-decoration: underline;
+}
+
+/* Evita que un mensaje o nombre largo se salga de su cuadro. */
+.mensaje {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.nombre-archivo,
+.correo-usuario {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.nombre-archivo {
+  flex: 1;
+}

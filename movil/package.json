@@ -1,0 +1,17 @@
+{
+  "name": "mi-tienda-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Versión Android de Mi tienda",
+  "scripts": {
+    "preparar": "cordova prepare android",
+    "compilar": "cordova build android --release -- --packageType=apk"
+  },
+  "devDependencies": {
+    "cordova": "13.0.0",
+    "cordova-android": "15.1.0"
+  },
+  "cordova": {
+    "platforms": ["android"]
+  }
+}

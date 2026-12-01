@@ -1,0 +1,30 @@
+{
+  "name": "examen-productos-react",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/iniciar-local.cjs",
+    "dev": "vite --host 127.0.0.1 --port 5180 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5181",
+    "emuladores": "node scripts/iniciar-local.cjs --solo-emuladores",
+    "build:publicar": "node scripts/compilar-publicacion.mjs",
+    "build:android": "npm run build:publicar && node scripts/preparar-android.mjs"
+  },
+  "dependencies": {
+    "firebase": "12.5.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "simple-react-validator": "1.6.2",
+    "bootstrap": "5.3.8",
+    "react-router-dom": "6.30.1"
+  },
+  "devDependencies": {
+    "firebase-tools": "15.35.0",
+    "vite": "6.4.5"
+  },
+  "engines": {
+    "node": ">=22.15.0 <23"
+  }
+}

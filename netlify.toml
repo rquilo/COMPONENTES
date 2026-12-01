@@ -1,0 +1,8 @@
+[build]
+  command = "npm run build:publicar"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Son identificadores públicos de Firebase, no credenciales.
+  SECRETS_SCAN_OMIT_KEYS = "VITE_FIREBASE_AUTH_DOMAIN,VITE_FIREBASE_PROJECT_ID"
